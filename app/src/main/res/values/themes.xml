@@ -1,0 +1,7 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.FoodOrderApp" parent="Theme.AppCompat.DayNight.DarkActionBar">
+    </style>
+
+    <style name="Theme.FoodOrderApp" parent="Base.Theme.FoodOrderApp" />
+
+</resources>
